@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>데이터 삭제 요청 | Munzi</title>
+  <style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6; color: #333; background-color: #f5f5f5; padding: 20px;
+  }
+  .container {
+    max-width: 800px; margin: 0 auto; background: #fff;
+    padding: 40px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  }
+  h1 { color: #1a1a1a; margin-bottom: 10px; font-size: 28px; }
+  .app-name { color: #666; font-size: 16px; margin-bottom: 30px; }
+  h2 { color: #333; margin-top: 30px; margin-bottom: 15px; font-size: 20px; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+  h3 { color: #444; margin-top: 20px; margin-bottom: 10px; font-size: 16px; }
+  p, li { margin-bottom: 10px; }
+  ul { padding-left: 20px; }
+  .steps { background: #f8f9fa; border-radius: 8px; padding: 25px; margin: 20px 0; }
+  .step { display: flex; margin-bottom: 20px; }
+  .step:last-child { margin-bottom: 0; }
+  .step-number {
+    background: #333; color: #fff; width: 32px; height: 32px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: bold; margin-right: 15px; flex-shrink: 0;
+  }
+  .step-content { flex: 1; }
+  .step-content strong { display: block; margin-bottom: 5px; }
+  table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+  th, td { padding: 12px 15px; text-align: left; border-bottom: 1px solid #eee; }
+  th { background: #f8f9fa; font-weight: 600; }
+  .deleted { color: #d32f2f; }
+  .warning { background: #fff3e0; border-left: 4px solid #ff9800; padding: 15px 20px; margin: 20px 0; border-radius: 0 8px 8px 0; }
+  .contact { background: #e3f2fd; padding: 20px; border-radius: 8px; margin-top: 30px; }
+  .contact a { color: #1976d2; text-decoration: none; }
+  .contact a:hover { text-decoration: underline; }
+  footer { text-align: center; margin-top: 40px; color: #999; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>데이터 삭제 요청</h1>
+    <p class="app-name">Munzi (먼지) - Arachne Corp.</p>
+
+    <h2>개요</h2>
+    <p>Munzi는 사용자의 개인정보 보호를 중요하게 생각합니다. 이 페이지에서는 앱 내 계정 삭제 방법과 삭제되는 데이터에 대해 안내합니다.</p>
+
+    <h2>계정 삭제 방법</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+          <strong>앱 실행 및 로그인</strong>
+          Munzi 앱을 실행하고 삭제할 계정으로 로그인합니다.
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+          <strong>프로필 탭 이동</strong>
+          하단 네비게이션에서 '프로필' 탭을 선택합니다.
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+          <strong>설정 메뉴 진입</strong>
+          우측 상단의 메뉴 아이콘을 탭하고 '설정'을 선택합니다.
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-number">4</div>
+        <div class="step-content">
+          <strong>회원탈퇴 진행</strong>
+          '회원탈퇴' 버튼을 탭하고 안내에 따라 탈퇴를 완료합니다.
+        </div>
+      </div>
+    </div>
+
+    <h2>삭제되는 데이터</h2>
+    <p>계정 삭제 시 다음 데이터가 <strong>영구적으로 삭제</strong>됩니다:</p>
+    <table>
+      <tr>
+        <th>데이터 유형</th>
+        <th>처리</th>
+      </tr>
+      <tr>
+        <td>계정 정보 (이메일, 프로필)</td>
+        <td class="deleted">삭제</td>
+      </tr>
+      <tr>
+        <td>옷장 데이터 (의류 정보, 이미지)</td>
+        <td class="deleted">삭제</td>
+      </tr>
+      <tr>
+        <td>코디/아웃핏 데이터</td>
+        <td class="deleted">삭제</td>
+      </tr>
+      <tr>
+        <td>착용 기록</td>
+        <td class="deleted">삭제</td>
+      </tr>
+      <tr>
+        <td>팔로우/팔로잉 관계</td>
+        <td class="deleted">삭제</td>
+      </tr>
+      <tr>
+        <td>좋아요, 댓글</td>
+        <td class="deleted">삭제</td>
+      </tr>
+      <tr>
+        <td>채팅 메시지</td>
+        <td class="deleted">삭제</td>
+      </tr>
+    </table>
+
+    <div class="warning">
+      <strong>주의:</strong> 삭제된 데이터는 복구할 수 없습니다. 계정 삭제 전 필요한 데이터를 백업해주세요.
+    </div>
+
+    <h2>데이터 보존 기간</h2>
+    <p>계정 삭제 요청 후 모든 데이터는 <strong>즉시 삭제</strong>됩니다. 법적 의무에 따라 일부 거래 기록은 관련 법령에서 정한 기간 동안 보관될 수 있습니다.</p>
+
+    <div class="contact">
+      <h3>문의하기</h3>
+      <p>데이터 삭제와 관련하여 추가 문의사항이 있으시면 아래로 연락해주세요:</p>
+      <p>이메일: <a href="mailto:support@arachne.kr">support@arachne.kr</a></p>
+    </div>
+
+    <footer>
+      <p>© 2025 Arachne Corp. All rights reserved.</p>
+      <p>최종 업데이트: 2025년 1월</p>
+    </footer>
+  </div>
+</body>
+</html>
